@@ -14,8 +14,15 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
-        heading: ['Poppins', 'Inter', 'system-ui', 'sans-serif'],
+        sans: ['"Century Gothic"', 'CenturyGothic', 'Jost', 'system-ui', 'sans-serif'],
+        heading: ['"Century Gothic"', 'CenturyGothic', 'Jost', 'system-ui', 'sans-serif'],
+      },
+      // Keep the site's existing emphasis classes within a light brand scale.
+      fontWeight: {
+        normal: '300',
+        medium: '400',
+        semibold: '400',
+        bold: '300',
       },
       colors: {
         /* KredibilityPay Brand Colors */
