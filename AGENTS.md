@@ -8,3 +8,4 @@
 # Home visual trials
 
 - Keep homepage visual experiments scoped to its section components, so shared navigation and other pages retain their approved design.
+- Scope scroll connections to `.home-flow` in Inicio, using one cleaned-up IntersectionObserver and reduced-motion CSS; keep content visible and native scrolling intact.

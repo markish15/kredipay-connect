@@ -23,6 +23,51 @@ All colors MUST be HSL for proper theming.
   .page-hero-label {
     @apply flex min-h-16 items-center sm:min-h-11;
   }
+
+  /* Only Inicio: a continuous light surface and gentle scroll connections. */
+  .home-flow {
+    background: linear-gradient(180deg, hsl(var(--background)) 0%, hsl(var(--card)) 42%, hsl(var(--background)) 75%, hsl(var(--primary) / 0.06) 100%);
+  }
+
+  .home-flow > section:not(:first-child) {
+    position: relative;
+    background: transparent;
+  }
+
+  .home-flow > section:not(:first-child)::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 1px;
+    height: 48px;
+    background: linear-gradient(to bottom, hsl(var(--primary) / 0.08), hsl(var(--primary) / 0.55));
+    transform: scaleY(0.25);
+    transform-origin: top;
+    transition: transform 800ms ease;
+    pointer-events: none;
+  }
+
+  .home-flow > section.is-in-view::before {
+    transform: scaleY(1);
+  }
+
+  .home-flow > section:not(:first-child) > .container {
+    transform: translateY(16px);
+    transition: transform 800ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .home-flow > section.is-in-view > .container {
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .home-flow > section:not(:first-child)::before,
+    .home-flow > section:not(:first-child) > .container {
+      transform: none;
+      transition: none;
+    }
+  }
 }
 
 @layer base {

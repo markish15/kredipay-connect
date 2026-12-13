@@ -16,12 +16,12 @@ const CoverageMap = () => {
   ];
 
   return (
-    <section className="py-20 lg:py-28 bg-background">
+    <section className="py-20 bg-secondary/5">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-6 lg:gap-20 max-w-6xl mx-auto mb-14">
+        <div className="text-center max-w-3xl mx-auto mb-14">
           <h2 className="text-3xl lg:text-5xl font-semibold text-foreground mb-6">
             {t('coverageMap.title1')}{' '}
-            <span className="text-secondary">{t('coverageMap.title2')}</span>
+            <span className="text-primary">{t('coverageMap.title2')}</span>
           </h2>
           <p className="text-xl text-muted-foreground leading-relaxed">
             {t('coverageMap.description')}
@@ -32,7 +32,7 @@ const CoverageMap = () => {
           {countries.map((country) => (
             <Card
               key={country.code}
-              className="p-5 flex flex-col items-center gap-3 bg-transparent border border-border rounded-md shadow-none hover:border-primary transition-all duration-300"
+              className="p-4 flex flex-col items-center gap-2 bg-card/60 backdrop-blur-sm border-2 border-border/50 rounded-2xl hover:border-primary/40 hover:shadow-md transition-all duration-300"
             >
               <img
                 src={`https://flagcdn.com/w80/${country.code}.png`}
@@ -48,7 +48,7 @@ const CoverageMap = () => {
 
         <div className="text-center">
           <Link to="/mercados">
-            <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-md transition-all duration-300">
+            <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
               <MapPin className="mr-2 h-5 w-5" />
               {t('coverageMap.cta')}
               <ArrowRight className="ml-2 h-5 w-5" />

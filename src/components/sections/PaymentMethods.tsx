@@ -8,11 +8,11 @@ const PaymentMethods = () => {
   ];
 
   return (
-    <section className="py-20 lg:py-28 bg-card">
+    <section className="py-20 bg-gradient-to-b from-background to-secondary/5">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-6 lg:gap-20 max-w-6xl mx-auto mb-14">
+        <div className="text-center max-w-3xl mx-auto mb-14">
           <h2 className="text-3xl lg:text-5xl font-semibold text-foreground mb-6">
-            {t('paymentMethods.title1')} <span className="text-secondary">{t('paymentMethods.title2')}</span>
+            <span className="text-primary">{t('paymentMethods.title1')}</span> {t('paymentMethods.title2')}
           </h2>
           <p className="text-xl text-muted-foreground leading-relaxed">
             {t('paymentMethods.description')}
@@ -25,7 +25,7 @@ const PaymentMethods = () => {
             return (
               <div
                 key={method}
-                className="bg-card rounded-md border border-border hover:border-primary transition-all duration-300 w-[140px] h-[80px] flex items-center justify-center p-3"
+                className="bg-card/60 backdrop-blur-sm rounded-2xl border-2 border-border/50 hover:border-primary/40 hover:shadow-md transition-all duration-300 w-[140px] h-[80px] flex items-center justify-center p-3"
               >
                 <PaymentMethodLogo 
                   method={method} 
