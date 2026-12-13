@@ -18,14 +18,14 @@ const Hero = () => {
   };
 
   return (
-    <section className="relative py-24 lg:py-36 overflow-hidden">
+    <section className="page-hero relative pb-24 lg:pb-36 overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-br from-background via-background to-primary/5" />
       <div className="absolute top-20 right-0 w-[500px] h-[500px] bg-primary/10 rounded-full blur-3xl" />
       <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-secondary/10 rounded-full blur-3xl" />
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
         <div className="max-w-4xl mx-auto text-center space-y-8">
-          <div className="flex justify-center">
+          <div className="page-hero-label justify-center">
             <span className="inline-block text-xs md:text-sm font-semibold tracking-widest uppercase text-primary border border-primary/30 bg-primary/5 backdrop-blur-sm px-6 py-2.5 rounded-full hover:border-primary/60 hover:bg-primary/10 hover:shadow-md transition-all duration-300 cursor-default">
               {t('hero.slogan')}
             </span>

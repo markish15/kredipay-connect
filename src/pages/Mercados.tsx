@@ -56,17 +56,17 @@ const Mercados = () => {
       <Header />
 
       {/* Hero */}
-      <section className="relative py-28 lg:py-36 overflow-hidden min-h-[500px]">
+      <section className="page-hero relative pb-28 lg:pb-36 overflow-hidden min-h-[500px]">
         <div className="absolute inset-0">
           <img src={mercadosHero} alt="Mercados LatAm" className="w-full h-full object-cover object-[center_30%]" />
           <div className="absolute inset-0 bg-foreground/70" />
         </div>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
-            <p className="text-sm font-semibold tracking-widest uppercase text-primary mb-4">
+            <p className="page-hero-label justify-center text-sm font-semibold tracking-widest uppercase text-primary mb-8">
               {t('mercados.heroLabel')}
             </p>
-            <h1 className="text-4xl lg:text-6xl font-bold text-card mb-6 leading-normal">
+            <h1 className="text-4xl lg:text-6xl font-bold text-card mb-6 leading-tight">
               {t('mercados.heroTitle1')} <span className="text-primary">{t('mercados.heroTitle2')}</span> {t('mercados.heroTitle3')}
             </h1>
             <p className="text-lg text-card/80 max-w-2xl mx-auto leading-relaxed">

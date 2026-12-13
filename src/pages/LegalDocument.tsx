@@ -35,9 +35,9 @@ const LegalDocument = ({ document }: LegalDocumentProps) => {
     <div className="min-h-screen bg-background">
       <Header />
       <main>
-        <header className="border-b border-border bg-card/40 py-16 lg:py-20">
+        <header className="page-hero border-b border-border bg-card/40 pb-16 lg:pb-20">
           <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-primary">
+            <p className="page-hero-label mb-8 text-sm font-semibold uppercase tracking-widest text-primary">
               {content.eyebrow}
             </p>
             <h1 className="max-w-3xl text-4xl font-bold leading-tight text-foreground lg:text-6xl">

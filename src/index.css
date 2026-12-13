@@ -6,6 +6,16 @@
 All colors MUST be HSL for proper theming.
 */
 
+@layer components {
+  .page-hero {
+    @apply pt-24;
+  }
+
+  .page-hero-label {
+    @apply flex min-h-16 items-center sm:min-h-11;
+  }
+}
+
 @layer base {
   :root {
     /* KredibilityPay Brand Colors */

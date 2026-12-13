@@ -29,12 +29,12 @@ const Nosotros = () => {
       <Header />
 
       {/* Hero */}
-      <section className="relative py-16 overflow-hidden">
+      <section className="page-hero relative pb-16 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-secondary/5" />
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="max-w-4xl mx-auto text-center mb-10">
-            <p className="text-sm font-semibold tracking-widest uppercase text-primary mb-4">{t('nosotros.heroLabel')}</p>
-            <h1 className="text-4xl lg:text-6xl font-bold text-foreground mb-6">
+            <p className="page-hero-label justify-center text-sm font-semibold tracking-widest uppercase text-primary mb-8">{t('nosotros.heroLabel')}</p>
+            <h1 className="text-4xl lg:text-6xl font-bold text-foreground mb-6 leading-tight">
               {t('nosotros.heroTitle1')}{' '}
               <span className="text-primary">{t('nosotros.heroTitle2')}</span>
             </h1>
