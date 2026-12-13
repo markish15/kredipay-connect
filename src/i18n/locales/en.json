@@ -19,7 +19,7 @@
     "ctaSecondary": "View Solutions",
     "stat1Value": "250+",
     "stat1Label": "Payment Methods",
-    "stat2Value": "15+",
+    "stat2Value": "10+",
     "stat2Label": "LatAm Countries",
     "stat3Value": "50+",
     "stat3Label": "Currencies"
@@ -261,7 +261,7 @@
     "faqTitle": "Frequently Asked Questions",
     "faqs": [
       { "question": "What is KredibilityPay?", "answer": "KredibilityPay is a payment gateway specialized in emerging markets. We offer a single API to integrate 250+ local payment methods in LatAm, enabling global companies to collect and pay simply and securely." },
-      { "question": "In which countries do you operate?", "answer": "We operate in over 15 countries, with a strong presence in Brazil, Mexico, Colombia, Chile, Peru, Argentina, and Uruguay." },
+      { "question": "In which countries do you operate?", "answer": "We operate in over 10 countries, with a strong presence in Brazil, Mexico, Colombia, Chile, Peru, Argentina, and Uruguay." },
       { "question": "How long does integration take?", "answer": "Basic integration can be completed in 1-2 days with our SDKs and documentation. For more complex enterprise integrations, our technical team accompanies you every step." },
       { "question": "What payment methods do you support?", "answer": "We support over 250 methods including Pix, OXXO, PSE, SPEI, Boleto, Yape, MercadoPago, local bank transfers, local and international cards, digital wallets, and cash payments." },
       { "question": "How do you handle compliance and regulation?", "answer": "We comply with KYC/AML in each jurisdiction, and hold local licenses where required. Our compliance team continuously monitors regulations." },
