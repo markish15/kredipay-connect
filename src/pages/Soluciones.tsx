@@ -5,12 +5,12 @@ import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { useTranslation } from 'react-i18next';
 import {
-  ArrowRight, Gamepad2, TrendingUp, ShoppingCart, Plane,
+  ArrowRight, Gamepad2, TrendingUp, ShoppingCart,
   BarChart3, Layers, CheckCircle2, ArrowDownToLine, ArrowUpFromLine,
   LayoutDashboard, Users, FileBarChart, Settings, Shield,
 } from 'lucide-react';
 
-const industryIcons = [Gamepad2, TrendingUp, ShoppingCart, Plane, Layers];
+const industryIcons = [Gamepad2, TrendingUp, ShoppingCart, Layers];
 const kpiIcons = [BarChart3, TrendingUp, Shield, Users];
 const featureIcons = [LayoutDashboard, FileBarChart, Users, Shield, Settings];
 
@@ -56,24 +56,10 @@ const Soluciones = () => {
           </div>
 
           <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {industries.slice(0, 3).map((ind, i) => {
+            {industries.map((ind, i) => {
               const Icon = industryIcons[i];
               return (
-                <Card key={ind.name} className="p-8 bg-card/50 backdrop-blur-sm border-2 rounded-3xl hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
-                  <div className="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center mb-5">
-                    <Icon className="h-7 w-7 text-primary" />
-                  </div>
-                  <h3 className="text-xl font-semibold text-foreground mb-3">{ind.name}</h3>
-                  <p className="text-muted-foreground leading-relaxed">{ind.description}</p>
-                </Card>
-              );
-            })}
-          </div>
-          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto mt-8">
-            {industries.slice(3).map((ind, i) => {
-              const Icon = industryIcons[i + 3];
-              return (
-                <Card key={ind.name} className="p-8 bg-card/50 backdrop-blur-sm border-2 rounded-3xl hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+                <Card key={ind.name} className={`p-8 bg-card/50 backdrop-blur-sm border-2 rounded-3xl hover:shadow-lg hover:-translate-y-1 transition-all duration-300 ${i === industries.length - 1 ? 'md:col-span-3' : ''}`}>
                   <div className="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center mb-5">
                     <Icon className="h-7 w-7 text-primary" />
                   </div>

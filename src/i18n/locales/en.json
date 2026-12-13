@@ -86,8 +86,7 @@
       { "name": "Gaming", "description": "In-game payments, subscriptions, and microtransactions with preferred local methods." },
       { "name": "Trading", "description": "Trading account funding and withdrawals with fast settlement and multiple currencies." },
       { "name": "eCommerce", "description": "Optimized checkout with the payment methods your customers actually use." },
-      { "name": "Travel & Airlines", "description": "Airlines, search engines, and agencies with local payments in each origin market." },
-      { "name": "Other Sectors", "description": "SaaS, education, marketplaces, and more. Flexible solution that adapts to your vertical." }
+      { "name": "Other Sectors", "description": "Travel & Airlines, SaaS, education, marketplaces, and more. Local payments for airlines, search engines, and agencies in each origin market, with a flexible solution that adapts to your vertical." }
     ],
     "payinsTitle": "Pay-ins",
     "payoutsTitle": "Pay-outs",
