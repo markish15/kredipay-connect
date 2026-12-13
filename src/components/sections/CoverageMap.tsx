@@ -19,7 +19,7 @@ const CoverageMap = () => {
     <section className="py-20 bg-secondary/5">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-14">
-          <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-6">
+          <h2 className="text-3xl lg:text-5xl font-semibold text-foreground mb-6">
             {t('coverageMap.title1')}{' '}
             <span className="text-primary">{t('coverageMap.title2')}</span>
           </h2>

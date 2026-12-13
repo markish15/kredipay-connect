@@ -47,7 +47,7 @@ const Industrias = () => {
         <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-secondary/5" />
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-5xl lg:text-6xl font-bold text-foreground mb-6">
+            <h1 className="text-5xl lg:text-6xl font-semibold text-foreground mb-6">
               {t('industrias.heroTitle1')} <span className="text-primary">{t('industrias.heroTitle2')}</span>
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed mb-8">{t('industrias.heroDesc')}</p>
@@ -69,7 +69,7 @@ const Industrias = () => {
                         <div className="inline-flex items-center justify-center w-16 h-16 bg-primary/10 rounded-2xl mb-6">
                           <Icon className="h-8 w-8 text-primary" />
                         </div>
-                        <h2 className="text-4xl font-bold text-foreground mb-4">{industry.title}</h2>
+                        <h2 className="text-4xl font-semibold text-foreground mb-4">{industry.title}</h2>
                         <p className="text-lg text-muted-foreground mb-8">{industry.description}</p>
 
                         <div className="flex flex-wrap gap-2 mb-8">
@@ -129,7 +129,7 @@ const Industrias = () => {
       <section className="py-20 bg-primary/5">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
-            <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6">{t('industrias.ctaTitle')}</h2>
+            <h2 className="text-3xl lg:text-4xl font-semibold text-foreground mb-6">{t('industrias.ctaTitle')}</h2>
             <p className="text-lg text-muted-foreground mb-8">{t('industrias.ctaDesc')}</p>
             <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90">{t('industrias.ctaBtn')}</Button>
           </div>

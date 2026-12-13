@@ -40,7 +40,7 @@ const LegalDocument = ({ document }: LegalDocumentProps) => {
             <p className="page-hero-label mb-8 text-sm font-semibold uppercase tracking-widest text-primary">
               {content.eyebrow}
             </p>
-            <h1 className="max-w-3xl text-4xl font-bold leading-tight text-foreground lg:text-6xl">
+            <h1 className="max-w-3xl text-4xl font-semibold leading-tight text-foreground lg:text-6xl">
               {content.title}
             </h1>
             <p className="mt-5 text-sm text-muted-foreground">{content.updated}</p>

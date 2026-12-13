@@ -20,7 +20,7 @@ const HomeCTA = () => {
   return (
     <section className="py-24 bg-gradient-to-r from-primary/10 via-secondary/10 to-primary/10">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-6">
+        <h2 className="text-3xl lg:text-5xl font-semibold text-foreground mb-6">
           {t('homeCTA.title1')}{' '}
           <span className="text-primary">{t('homeCTA.title2')}</span>?
         </h2>

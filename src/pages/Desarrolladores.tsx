@@ -80,7 +80,7 @@ console.log('Status:', charge.status);`;
         <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-secondary/5" />
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-5xl lg:text-6xl font-bold text-foreground mb-6">
+            <h1 className="text-5xl lg:text-6xl font-semibold text-foreground mb-6">
               {t('desarrolladores.heroTitle1')} <span className="text-primary">{t('desarrolladores.heroTitle2')}</span>
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed mb-8">{t('desarrolladores.heroDesc')}</p>
@@ -105,7 +105,7 @@ console.log('Status:', charge.status);`;
             <div>
               <div className="flex items-center space-x-3 mb-6">
                 <Code2 className="h-8 w-8 text-primary" />
-                <h2 className="text-3xl font-bold text-foreground">{t('desarrolladores.quickStart')}</h2>
+                <h2 className="text-3xl font-semibold text-foreground">{t('desarrolladores.quickStart')}</h2>
               </div>
               <Card className="p-6 bg-card/50 backdrop-blur-sm border-2 rounded-2xl overflow-hidden">
                 <div className="bg-slate-950 text-slate-50 p-6 rounded-lg overflow-x-auto">
@@ -117,7 +117,7 @@ console.log('Status:', charge.status);`;
             <div>
               <div className="flex items-center space-x-3 mb-6">
                 <Terminal className="h-8 w-8 text-primary" />
-                <h2 className="text-3xl font-bold text-foreground">{t('desarrolladores.sdksPlugins')}</h2>
+                <h2 className="text-3xl font-semibold text-foreground">{t('desarrolladores.sdksPlugins')}</h2>
               </div>
 
               <div className="space-y-6">
@@ -154,7 +154,7 @@ console.log('Status:', charge.status);`;
       <section className="py-20 bg-secondary/5">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-4">{t('desarrolladores.apiReference')}</h2>
+            <h2 className="text-3xl lg:text-4xl font-semibold text-foreground mb-4">{t('desarrolladores.apiReference')}</h2>
             <p className="text-lg text-muted-foreground">{t('desarrolladores.apiDesc')}</p>
           </div>
 
@@ -181,7 +181,7 @@ console.log('Status:', charge.status);`;
             <div>
               <div className="flex items-center space-x-3 mb-6">
                 <Webhook className="h-8 w-8 text-primary" />
-                <h2 className="text-3xl font-bold text-foreground">{t('desarrolladores.webhooks')}</h2>
+                <h2 className="text-3xl font-semibold text-foreground">{t('desarrolladores.webhooks')}</h2>
               </div>
               <p className="text-lg text-muted-foreground mb-6">{t('desarrolladores.webhooksDesc')}</p>
               <ul className="space-y-3">
@@ -207,27 +207,27 @@ console.log('Status:', charge.status);`;
       <section className="py-20 bg-primary/5">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-4">{t('desarrolladores.recursosTitle')}</h2>
+            <h2 className="text-3xl lg:text-4xl font-semibold text-foreground mb-4">{t('desarrolladores.recursosTitle')}</h2>
           </div>
 
           <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
             <Card className="p-6 bg-card/50 backdrop-blur-sm border-2 rounded-2xl text-center hover:scale-105 transition-transform cursor-pointer">
               <Key className="h-12 w-12 text-primary mx-auto mb-4" />
-              <h3 className="text-xl font-bold text-foreground mb-2">{t('desarrolladores.apiKeys')}</h3>
+              <h3 className="text-xl font-semibold text-foreground mb-2">{t('desarrolladores.apiKeys')}</h3>
               <p className="text-sm text-muted-foreground mb-4">{t('desarrolladores.apiKeysDesc')}</p>
               <Button variant="outline" size="sm">{t('desarrolladores.irDashboard')}</Button>
             </Card>
 
             <Card className="p-6 bg-card/50 backdrop-blur-sm border-2 rounded-2xl text-center hover:scale-105 transition-transform cursor-pointer">
               <Book className="h-12 w-12 text-primary mx-auto mb-4" />
-              <h3 className="text-xl font-bold text-foreground mb-2">{t('desarrolladores.guias')}</h3>
+              <h3 className="text-xl font-semibold text-foreground mb-2">{t('desarrolladores.guias')}</h3>
               <p className="text-sm text-muted-foreground mb-4">{t('desarrolladores.guiasDesc')}</p>
               <Button variant="outline" size="sm">{t('desarrolladores.verGuias')}</Button>
             </Card>
 
             <Card className="p-6 bg-card/50 backdrop-blur-sm border-2 rounded-2xl text-center hover:scale-105 transition-transform cursor-pointer">
               <PlayCircle className="h-12 w-12 text-primary mx-auto mb-4" />
-              <h3 className="text-xl font-bold text-foreground mb-2">{t('desarrolladores.sandbox')}</h3>
+              <h3 className="text-xl font-semibold text-foreground mb-2">{t('desarrolladores.sandbox')}</h3>
               <p className="text-sm text-muted-foreground mb-4">{t('desarrolladores.sandboxDesc')}</p>
               <Button variant="outline" size="sm">{t('desarrolladores.acceder')}</Button>
             </Card>

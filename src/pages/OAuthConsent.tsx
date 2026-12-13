@@ -63,7 +63,7 @@ const OAuthConsent = () => {
         <Card className="w-full max-w-md p-8">
           {error && (
             <div>
-              <h1 className="text-xl font-bold mb-2">Authorization error</h1>
+              <h1 className="text-xl font-semibold mb-2">Authorization error</h1>
               <p className="text-sm text-muted-foreground">{error}</p>
             </div>
           )}
@@ -71,7 +71,7 @@ const OAuthConsent = () => {
           {!error && checkedSession && !details && <p>Loading authorization…</p>}
           {!error && details && (
             <>
-              <h1 className="text-xl font-bold mb-2">
+              <h1 className="text-xl font-semibold mb-2">
                 Connect {details.client?.name ?? "an app"} to KredibilityPay
               </h1>
               <p className="text-sm text-muted-foreground mb-4">

@@ -17,12 +17,12 @@ export default {
         sans: ['"Century Gothic"', 'CenturyGothic', 'Jost', 'system-ui', 'sans-serif'],
         heading: ['"Century Gothic"', 'CenturyGothic', 'Jost', 'system-ui', 'sans-serif'],
       },
-      // Keep the site's existing emphasis classes within a light brand scale.
+      // Preserve light body text while distinguishing headlines and figures.
       fontWeight: {
         normal: '300',
         medium: '400',
-        semibold: '400',
-        bold: '300',
+        semibold: '600',
+        bold: '700',
       },
       colors: {
         /* KredibilityPay Brand Colors */

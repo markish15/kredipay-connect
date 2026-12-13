@@ -32,7 +32,7 @@ const Soluciones = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="max-w-4xl mx-auto text-center">
             <p className="page-hero-label justify-center text-sm font-semibold tracking-widest uppercase text-primary mb-8">{t('soluciones.heroLabel')}</p>
-            <h1 className="text-4xl lg:text-6xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl lg:text-6xl font-semibold text-foreground mb-6 leading-tight">
               {t('soluciones.heroTitle1')}{' '}
               <span className="text-primary">{t('soluciones.heroTitle2')}</span>
             </h1>
@@ -50,7 +50,7 @@ const Soluciones = () => {
       <section className="py-20">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-6">
+            <h2 className="text-3xl lg:text-5xl font-semibold text-foreground mb-6">
               {t('soluciones.industriesTitle1')} <span className="text-primary">{t('soluciones.industriesTitle2')}</span> {t('soluciones.industriesTitle3')}
             </h2>
           </div>
@@ -90,7 +90,7 @@ const Soluciones = () => {
       <section className="py-20 bg-secondary/5">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-6">
+            <h2 className="text-3xl lg:text-5xl font-semibold text-foreground mb-6">
               <span className="text-primary">{t('soluciones.payinsTitle')}</span> &{' '}
               <span className="text-primary">{t('soluciones.payoutsTitle')}</span>
             </h2>
@@ -103,7 +103,7 @@ const Soluciones = () => {
                 <div className="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center">
                   <ArrowDownToLine className="h-7 w-7 text-primary" />
                 </div>
-                <h3 className="text-2xl font-bold text-foreground">{t('soluciones.payinsTitle')}</h3>
+                <h3 className="text-2xl font-semibold text-foreground">{t('soluciones.payinsTitle')}</h3>
               </div>
               <p className="text-muted-foreground mb-6 leading-relaxed">{t('soluciones.payinsDesc')}</p>
               <div className="space-y-3">
@@ -121,7 +121,7 @@ const Soluciones = () => {
                 <div className="w-14 h-14 bg-secondary/10 rounded-2xl flex items-center justify-center">
                   <ArrowUpFromLine className="h-7 w-7 text-secondary" />
                 </div>
-                <h3 className="text-2xl font-bold text-foreground">{t('soluciones.payoutsTitle')}</h3>
+                <h3 className="text-2xl font-semibold text-foreground">{t('soluciones.payoutsTitle')}</h3>
               </div>
               <p className="text-muted-foreground mb-6 leading-relaxed">{t('soluciones.payoutsDesc')}</p>
               <div className="space-y-3">
@@ -141,7 +141,7 @@ const Soluciones = () => {
       <section className="py-20">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-6">
+            <h2 className="text-3xl lg:text-5xl font-semibold text-foreground mb-6">
               {t('soluciones.portalTitle')} <span className="text-primary">{t('soluciones.portalTitle2')}</span>
             </h2>
             <p className="text-xl text-muted-foreground leading-relaxed">{t('soluciones.portalDesc')}</p>
@@ -199,7 +199,7 @@ const Soluciones = () => {
       {/* CTA */}
       <section className="py-24 bg-gradient-to-r from-primary/10 via-secondary/10 to-primary/10">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-6">
+          <h2 className="text-3xl lg:text-5xl font-semibold text-foreground mb-6">
             {t('soluciones.ctaTitle1')}{' '}
             <span className="text-primary">{t('soluciones.ctaTitle2')}</span>?
           </h2>

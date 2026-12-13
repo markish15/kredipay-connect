@@ -66,7 +66,7 @@ const Mercados = () => {
             <p className="page-hero-label justify-center text-sm font-semibold tracking-widest uppercase text-primary mb-8">
               {t('mercados.heroLabel')}
             </p>
-            <h1 className="text-4xl lg:text-6xl font-bold text-card mb-6 leading-tight">
+            <h1 className="text-4xl lg:text-6xl font-semibold text-card mb-6 leading-tight">
               {t('mercados.heroTitle1')} <span className="text-primary">{t('mercados.heroTitle2')}</span> {t('mercados.heroTitle3')}
             </h1>
             <p className="text-lg text-card/80 max-w-2xl mx-auto leading-relaxed">
@@ -80,7 +80,7 @@ const Mercados = () => {
       <section className="py-20">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-4">{t('mercados.insightsTitle')}</h2>
+            <h2 className="text-3xl lg:text-4xl font-semibold text-foreground mb-4">{t('mercados.insightsTitle')}</h2>
             <p className="text-lg text-muted-foreground">{t('mercados.insightsDesc')}</p>
           </div>
 
@@ -111,7 +111,7 @@ const Mercados = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6">
+              <h2 className="text-3xl lg:text-4xl font-semibold text-foreground mb-6">
                 {t('mercados.mobileTitle1')}{' '}
                 <span className="text-primary">{t('mercados.mobileTitle2')}</span>
               </h2>
@@ -127,7 +127,7 @@ const Mercados = () => {
       <section className="py-20">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-4">{t('mercados.zoomTitle')}</h2>
+            <h2 className="text-3xl lg:text-4xl font-semibold text-foreground mb-4">{t('mercados.zoomTitle')}</h2>
             <p className="text-lg text-muted-foreground">{t('mercados.zoomDesc')}</p>
           </div>
 
@@ -137,7 +137,7 @@ const Mercados = () => {
                 <div className="flex items-center gap-3 mb-4">
                   <span className="text-4xl">{country.flag}</span>
                   <div>
-                    <h3 className="text-xl font-bold text-foreground">{country.name}</h3>
+                    <h3 className="text-xl font-semibold text-foreground">{country.name}</h3>
                     <div className="flex gap-3 text-xs text-muted-foreground">
                       <span>{country.population} {t('mercados.hab')}</span>
                       <span>•</span>
@@ -180,7 +180,7 @@ const Mercados = () => {
       <section className="py-24 bg-gradient-to-r from-primary/10 via-secondary/10 to-primary/10">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <Globe className="h-12 w-12 text-primary mx-auto mb-6" />
-          <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-6">
+          <h2 className="text-3xl lg:text-5xl font-semibold text-foreground mb-6">
             {t('mercados.ctaTitle1')} <span className="text-primary">{t('mercados.ctaTitle2')}</span>?
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed">{t('mercados.ctaDesc')}</p>

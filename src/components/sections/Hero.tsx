@@ -31,7 +31,7 @@ const Hero = () => {
             </span>
           </div>
 
-          <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold text-foreground leading-tight">
+          <h1 className="text-4xl md:text-5xl lg:text-7xl font-semibold text-foreground leading-tight">
             {t('hero.title1')}{' '}
             <span className="text-primary">{t('hero.title2')}</span>
           </h1>

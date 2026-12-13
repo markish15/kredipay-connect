@@ -59,7 +59,7 @@ const Cobertura = () => {
         <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-secondary/5" />
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-5xl lg:text-6xl font-bold text-foreground mb-6">
+            <h1 className="text-5xl lg:text-6xl font-semibold text-foreground mb-6">
               {t('cobertura.heroTitle1')} <span className="text-primary">{t('cobertura.heroTitle2')}</span>
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed">{t('cobertura.heroDesc')}</p>
@@ -94,7 +94,7 @@ const Cobertura = () => {
                   <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center">
                     <MapPin className="h-6 w-6 text-primary" />
                   </div>
-                  <h2 className="text-3xl font-bold text-foreground">{region.name}</h2>
+                  <h2 className="text-3xl font-semibold text-foreground">{region.name}</h2>
                   <Badge variant="secondary" className="bg-primary/10 text-primary">
                     {region.countries.length} {t('cobertura.paises')}
                   </Badge>
@@ -119,7 +119,7 @@ const Cobertura = () => {
                               alt={country.name}
                               className="w-12 h-9 object-cover rounded shadow-md"
                             />
-                            <h3 className="text-lg font-bold text-foreground">{country.name}</h3>
+                            <h3 className="text-lg font-semibold text-foreground">{country.name}</h3>
                           </div>
                           <Badge variant="outline" className="text-xs">{country.code}</Badge>
                         </div>
@@ -152,7 +152,7 @@ const Cobertura = () => {
       <section className="py-20 bg-primary/5">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
-            <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6">{t('cobertura.ctaTitle')}</h2>
+            <h2 className="text-3xl lg:text-4xl font-semibold text-foreground mb-6">{t('cobertura.ctaTitle')}</h2>
             <p className="text-lg text-muted-foreground mb-8">{t('cobertura.ctaDesc')}</p>
             <button className="px-8 py-4 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90 transition-colors">
               {t('cobertura.ctaBtn')}

@@ -36,7 +36,7 @@ const GeographicCoverage = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-6">
+          <h2 className="text-3xl lg:text-5xl font-semibold text-foreground mb-6">
             <span className="text-primary">Cobertura Geográfica</span> Global
           </h2>
           <p className="text-xl text-muted-foreground leading-relaxed">
@@ -53,7 +53,7 @@ const GeographicCoverage = () => {
                   <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center">
                     <MapPin className="h-6 w-6 text-primary" />
                   </div>
-                  <h3 className="text-2xl font-bold text-foreground">{region.name}</h3>
+                  <h3 className="text-2xl font-semibold text-foreground">{region.name}</h3>
                 </div>
 
                 <div className="grid gap-4">

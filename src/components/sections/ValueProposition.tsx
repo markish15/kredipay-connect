@@ -40,7 +40,7 @@ const ValueProposition = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-6">
+          <h2 className="text-3xl lg:text-5xl font-semibold text-foreground mb-6">
             La propuesta de valor que{' '}
             <span className="text-primary">marca la diferencia</span>
           </h2>
@@ -84,7 +84,7 @@ const ValueProposition = () => {
               <Check className="h-8 w-8 text-primary" />
             </div>
             
-            <h3 className="text-2xl lg:text-3xl font-bold text-foreground">
+            <h3 className="text-2xl lg:text-3xl font-semibold text-foreground">
               Nuestra Misión
             </h3>
             

@@ -34,7 +34,7 @@ const Nosotros = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="max-w-4xl mx-auto text-center mb-10">
             <p className="page-hero-label justify-center text-sm font-semibold tracking-widest uppercase text-primary mb-8">{t('nosotros.heroLabel')}</p>
-            <h1 className="text-4xl lg:text-6xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl lg:text-6xl font-semibold text-foreground mb-6 leading-tight">
               {t('nosotros.heroTitle1')}{' '}
               <span className="text-primary">{t('nosotros.heroTitle2')}</span>
             </h1>
@@ -49,7 +49,7 @@ const Nosotros = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <Badge className="bg-primary/20 text-primary border-primary/30 mb-6">{t('nosotros.razonBadge')}</Badge>
-              <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6">{t('nosotros.razonTitle')}</h2>
+              <h2 className="text-3xl lg:text-4xl font-semibold text-foreground mb-6">{t('nosotros.razonTitle')}</h2>
               <div className="space-y-4 text-lg text-muted-foreground leading-relaxed">
                 <p>{t('nosotros.razonP1')}</p>
                 <p>{t('nosotros.razonP2')}</p>
@@ -67,7 +67,7 @@ const Nosotros = () => {
       <section className="py-20 bg-secondary/5">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-4">{t('nosotros.valoresTitle')}</h2>
+            <h2 className="text-3xl lg:text-4xl font-semibold text-foreground mb-4">{t('nosotros.valoresTitle')}</h2>
             <p className="text-lg text-muted-foreground">{t('nosotros.valoresDesc')}</p>
           </div>
 
@@ -79,7 +79,7 @@ const Nosotros = () => {
                   <div className="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
                     <Icon className="h-7 w-7 text-primary" />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-2">{value.title}</h3>
+                  <h3 className="text-xl font-semibold text-foreground mb-2">{value.title}</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">{value.description}</p>
                 </Card>
               );
@@ -93,7 +93,7 @@ const Nosotros = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto">
             <div className="text-center mb-12">
-              <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-4">{t('nosotros.faqTitle')}</h2>
+              <h2 className="text-3xl lg:text-4xl font-semibold text-foreground mb-4">{t('nosotros.faqTitle')}</h2>
             </div>
 
             <Accordion type="single" collapsible className="space-y-4">
@@ -111,7 +111,7 @@ const Nosotros = () => {
       {/* CTA */}
       <section className="py-24 bg-gradient-to-r from-primary/10 via-secondary/10 to-primary/10">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-6">
+          <h2 className="text-3xl lg:text-5xl font-semibold text-foreground mb-6">
             {t('nosotros.ctaTitle1')} <span className="text-primary">{t('nosotros.ctaTitle2')}</span>?
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed">{t('nosotros.ctaDesc')}</p>

@@ -70,7 +70,7 @@ const Auth = () => {
       <Header />
       <main className="container mx-auto px-4 py-16 flex justify-center">
         <Card className="w-full max-w-md p-8">
-          <h1 className="text-2xl font-bold mb-2">
+          <h1 className="text-2xl font-semibold mb-2">
             {mode === "signin" ? "Sign in" : "Create account"}
           </h1>
           <p className="text-sm text-muted-foreground mb-6">

@@ -133,6 +133,6 @@ All colors MUST be HSL for proper theming.
   }
   
   h1, h2, h3, h4, h5, h6 {
-    @apply font-heading;
+    @apply font-heading font-semibold;
   }
 }

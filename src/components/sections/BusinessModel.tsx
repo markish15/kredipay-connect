@@ -38,7 +38,7 @@ const BusinessModel = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-6">
+          <h2 className="text-3xl lg:text-5xl font-semibold text-foreground mb-6">
             Modelo de Negocio{' '}
             <span className="text-primary">Transparente</span>
           </h2>
@@ -49,7 +49,7 @@ const BusinessModel = () => {
 
         {/* Flow Diagram */}
         <div className="mb-20">
-          <h3 className="text-2xl font-bold text-center text-foreground mb-12">Flujo de Transacciones</h3>
+          <h3 className="text-2xl font-semibold text-center text-foreground mb-12">Flujo de Transacciones</h3>
           
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
             {flowSteps.map((step, index) => (
@@ -75,7 +75,7 @@ const BusinessModel = () => {
 
         {/* Pricing Structure */}
         <div className="mb-16">
-          <h3 className="text-2xl font-bold text-center text-foreground mb-8">Estructura de Precios</h3>
+          <h3 className="text-2xl font-semibold text-center text-foreground mb-8">Estructura de Precios</h3>
           
           <Card className="p-8 bg-gradient-to-r from-primary/5 to-secondary/5 border-2 border-primary/20 rounded-3xl">
             <div className="grid md:grid-cols-3 gap-8">
@@ -108,7 +108,7 @@ const BusinessModel = () => {
 
         {/* Plans */}
         <div>
-          <h3 className="text-2xl font-bold text-center text-foreground mb-12">Planes de Servicio</h3>
+          <h3 className="text-2xl font-semibold text-center text-foreground mb-12">Planes de Servicio</h3>
           
           <div className="grid md:grid-cols-3 gap-8">
             {plans.map((plan, index) => (
@@ -129,7 +129,7 @@ const BusinessModel = () => {
                 )}
                 
                 <div className="text-center mb-6">
-                  <h4 className="text-2xl font-bold text-foreground mb-2">{plan.name}</h4>
+                  <h4 className="text-2xl font-semibold text-foreground mb-2">{plan.name}</h4>
                   <p className="text-muted-foreground">{plan.description}</p>
                 </div>
                 
